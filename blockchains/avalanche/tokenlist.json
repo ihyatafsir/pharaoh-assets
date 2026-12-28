@@ -288,7 +288,7 @@
       },
       {
         "address": "0x8835A2F66A7AaCCB297Cb985831A616B75e2E16c",
-        "name": "EUR\u00d8P",
+        "name": "EURØP",
         "symbol": "EUROP",
         "decimals": 6
       },
@@ -698,6 +698,12 @@
         "address": "0xb2D2135F3534618079cB664E72796b8349f340cc",
         "name": "Gator Dont Play ",
         "symbol": "GATOR",
+        "decimals": 18
+      },
+      {
+        "address": "0x3a40AD971021b6bAa96B19B003f592ec21985F91",
+        "name": "WyreNet",
+        "symbol": "WYRE",
         "decimals": 18
       }
     ]
